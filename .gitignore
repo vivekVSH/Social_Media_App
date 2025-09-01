@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+
+# Virtual environment
+Backend/venv/
+
+# Environment files
+Backend/.env
+Frontend/.env
+
+# Node modules
+Frontend/node_modules/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
